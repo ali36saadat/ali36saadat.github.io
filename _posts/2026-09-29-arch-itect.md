@@ -2,15 +2,12 @@
 layout: post
 title:  "Arch-itect"
 excerpt: "My Linux configuration files"
-image: "https://github.com/user-attachments/assets/54b8431e-9d50-4167-8000-23d7f62ffc56"
+image: "https://github.com/user-attachments/assets/f8f7e93d-cd16-4750-bc2d-c76f9c52e2f7"
 date: 2026-09-29
 categories: repositories
 toc: true
 ---
-# ARCH-ITECT
-<a href="https://ali36saadat.github.io/repositories/dotfiles">
-  <img src="https://github.com/user-attachments/assets/54b8431e-9d50-4167-8000-23d7f62ffc56" alt="header">
-</a>
+# Arch-itect
 
 ## Description
 [Arch Linux](https://www.archlinux.org/) bootstrap scripts. Fork of [ASafaeirad - architect](https://github.com/ASafaeirad/architect)
