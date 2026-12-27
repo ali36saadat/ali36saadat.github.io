@@ -1,22 +1,23 @@
 ---
-layout: page
+layout: default
 title: CV
 permalink: /cv/
-backcolor: "#EDECED"
 ---
 
-<main class="cv-intro">
-	<header class="cv-intro-heading">
-		<h1>Sorry Bro</h1>
-		<p>The CV is still being made</p>
-	</header>
-
-	<img
-		class="cv-intro-image"
-		src="https://i.ibb.co/VphXLGNm/joework.png"
-		alt="Portrait for the CV page"
-	>
-
-	<p class="cv-scroll-prompt">keep scrolling</p>
-	<a class="cv-home" href="{{ '/' | relative_url }}">Back to website</a>
-</main>
+<div class="cv-document">
+  <h1 class="page-title">Curriculum Vitae</h1>
+  <section class="cv-education" aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <div class="cv-entry">
+      <h3>University of Tehran</h3>
+      <p>M.Sc. in Computer Science · Algorithm and Computability Theory</p>
+      <span class="cv-date"><time datetime="2025-09">Sep 2025</time> – Present</span>
+    </div>
+    <div class="cv-entry">
+      <h3>Yazd University</h3>
+      <p>B.Sc. in Computer Science</p>
+      <span class="cv-date"><time datetime="2021-09">Sep 2021</time> – <time datetime="2025-09">Sep 2025</time></span>
+    </div>
+  </section>
+  {% include footer.html %}
+</div>
