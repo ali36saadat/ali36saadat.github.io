@@ -309,6 +309,10 @@ img {
   margin-top: 24px;
 }
 
+.archive-repositories ~ .site-footer {
+  margin-top: 24px;
+}
+
 .archive-repositories .archive-entry {
   gap: 12px;
 }
@@ -336,6 +340,11 @@ img {
   padding-top: 20px;
   margin-top: 20px;
   border-top: 1px solid var(--border-color);
+}
+
+.archive-repositories .archive-item:last-child {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
 }
 
 .archive-repositories h2 {
