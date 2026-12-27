@@ -2,9 +2,6 @@
 layout: post
 title:  "Tic Tac Toe Multiplayer"
 excerpt: "I made a Tic Tac Toe Multiplayer game with JavaScript and Socket IO for play online"
-image: "https://i.ibb.co/7d06D1XT/ddd.png"
-color: "#000000"
-backcolor: "#FFFFFF"
 date: 2024-05-13
 categories: repositories
 toc: true
