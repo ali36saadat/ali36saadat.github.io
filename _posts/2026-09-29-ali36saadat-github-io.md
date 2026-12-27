@@ -2,7 +2,7 @@
 layout: post
 title:  "Ali36Saadat.github.io"
 excerpt: "My Personal Website"
-image: "https://github.com/user-attachments/assets/f8d45292-2cd2-4b5b-934a-33369459249d"
+image: "https://github.com/user-attachments/assets/f8871016-f86d-4560-b910-e900c77e11af"
 date: 2026-10-06
 categories: repositories
 toc: true
