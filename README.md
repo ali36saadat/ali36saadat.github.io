@@ -1,5 +1,5 @@
-# My Personal Website
-[![Header](https://github.com/user-attachments/assets/f8d45292-2cd2-4b5b-934a-33369459249d)](https://ali36saadat.github.io/repositories/ali36saadat.github.io)
+# Personal Website
+[![Header](https://github.com/user-attachments/assets/f8871016-f86d-4560-b910-e900c77e11af)](https://ali36saadat.github.io/repositories/ali36saadat.github.io)
 
 ## Usage
 **Requirements:** `ruby` 3.0.0 or higher, GCC and Make (check versions using `gcc -v`,`g++ -v`, and `make -v`)
@@ -19,6 +19,3 @@ bundle install
 bundle exec jekyll serve
 ```
 4: Browse to [http://localhost:4000](http://localhost:4000) ( or [http://127.0.0.1:4000](http://127.0.0.1:4000) )
-
-## Links
- **[POST LINK](https://ali36saadat.github.io/posts/website-with-jekyll)**
