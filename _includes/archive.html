@@ -3,7 +3,7 @@
 <div class="archive-list archive-{{ include.type }}">
   {% for post in include.entries %}
     {% assign featured = false %}
-    {% if include.type == 'repositories' and post.featured_banner and post.image %}
+    {% if include.type == 'repositories' and post.image %}
       {% assign featured = true %}
     {% endif %}
     <article class="archive-item">
