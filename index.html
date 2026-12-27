@@ -1,28 +1,9 @@
 ---
 layout: default
 title: Home
-backcolor: "#EDECED"
 ---
-<div class="home-landing">
-  <div class="home-name">Hi there, I'm Ali Saadat</div>
-  <nav class="home-destinations" aria-label="Explore">
-    <!-- Publications temporarily hidden.
-    <a class="home-destination home-publications-link" href="{{ '/publications/' | relative_url }}">
-      <h1>Publications</h1>
-    </a>
-    -->
-    <a class="home-destination home-repositories-link" href="{{ '/repositories/' | relative_url }}">
-      <h1>Repositories</h1>
-    </a>
-    <a class="home-destination home-posts-link" href="{{ '/posts/' | relative_url }}">
-      <h1>Posts</h1>
-    </a>
-    <a class="home-destination home-cv-link" href="{{ '/cv/' | relative_url }}">
-      <h1>CV</h1>
-    </a>
-  </nav>
 
-  <footer class="home-footer">
-    {% include footer.html %}
-  </footer>
+<div class="home-landing">
+  <h1>Hi there,<br class="home-break"> I'm <strong>{{ site.author.name }}</strong></h1>
+  {% include footer.html %}
 </div>
