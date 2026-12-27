@@ -2,16 +2,12 @@
 <html lang="en-us">
   {% include head.html %}
 
-  <body style="--post-color: {{ page.backcolor | default: '#fafafa' }}; --sidebar-color: {{ page.color | default: '#141414' }};">
-    <main>
+  <body{% if page.url == '/' %} class="home"{% elsif page.body_class %} class="{{ page.body_class | escape }}"{% endif %}>
+    {% include header.html %}
 
-    {% include sidebar.html %}
-
-    <div class="content container{% if page.url == '/' %} content-home{% endif %}">
+    <main class="{{ page.main_class | default: 'content' | escape }}">
       {{ content }}
-    </div>
-    
     </main>
-    <script src="{{ '/assets/js/content-navigation.js' | relative_url }}"></script>
   </body>
 </html>
+

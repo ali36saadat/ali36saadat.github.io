@@ -2,16 +2,41 @@
 layout: default
 ---
 
-<div class="post">
-  <span>
-    <img src="{{ page.image | relative_url }}" alt="Ali Saadat" class="post-img">
-  </span>
-  <h1 class="post-title">{{ page.title }}</h1>
-  <div class="post-excerpt">{{ page.excerpt }}</div>
-  <span class="post-date">{{ page.date | date_to_string }}</span>
-  
-  {{ content }}
-
+{% assign repository = false %}
+{% if page.categories contains 'repositories' %}
+  {% assign repository = true %}
+{% endif %}
+<article class="post{% if repository %} repository-detail{% endif %}">
+  <header class="post-header">
+    {% if repository and page.image %}
+      <img class="repository-banner" src="{{ page.image | relative_url }}" alt="">
+    {% endif %}
+    {% if repository %}
+      <h1>{{ page.title | escape | replace: '.', '.<wbr>' }}</h1>
+    {% else %}
+      <h1>{{ page.title | escape }}</h1>
+    {% endif %}
+    {% assign excerpt = page.excerpt | strip_html | normalize_whitespace %}
+    {% if excerpt != empty %}
+      <p class="post-excerpt">{{ excerpt | escape_once }}</p>
+    {% endif %}
+    <div class="post-meta">
+      <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date_to_string }}</time>
+      {% unless repository %}
+        {% include contents.html %}
+      {% endunless %}
+    </div>
+  </header>
+  <div class="post-prose">
+    {% if repository == false and page.image %}
+      <img class="post-image" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}">
+    {% endif %}
+    {{ content }}
+  </div>
+  {% if repository == false %}
+    <nav class="post-back" aria-label="Post navigation">
+      <a href="{{ '/posts/' | relative_url }}">← Back to posts</a>
+    </nav>
+  {% endif %}
   {% include footer.html %}
-
-</div>
+</article>
