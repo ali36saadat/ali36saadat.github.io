@@ -1,0 +1,30 @@
+<h1 class="page-title">{{ page.title | escape }}</h1>
+
+<div class="archive-list archive-{{ include.type }}">
+  {% for post in include.entries %}
+    {% assign featured = false %}
+    {% if include.type == 'repositories' and post.featured_banner and post.image %}
+      {% assign featured = true %}
+    {% endif %}
+    <article class="archive-item">
+      <a class="archive-entry{% if featured %} archive-featured{% endif %}" href="{{ post.url | relative_url }}">
+        {% if featured %}
+          <img class="repository-banner" src="{{ post.image | relative_url }}" alt="">
+        {% endif %}
+        <div class="archive-entry-body">
+          <h2>{{ post.title | escape }}</h2>
+          {% assign excerpt = post.excerpt | strip_html | normalize_whitespace %}
+          {% if excerpt != empty %}
+            <p>{{ excerpt | escape_once }}</p>
+          {% endif %}
+          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date_to_string }}</time>
+        </div>
+        <span class="archive-arrow" aria-hidden="true">→</span>
+      </a>
+    </article>
+  {% else %}
+    {% unless include.type == 'posts' %}
+      <p class="archive-empty">No {{ include.type }} published yet.</p>
+    {% endunless %}
+  {% endfor %}
+</div>

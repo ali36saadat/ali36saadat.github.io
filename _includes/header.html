@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="site-navigation">
+    <nav aria-label="Main navigation">
+      <div class="site-brand">
+        <a class="site-logo" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} — Home"{% if page.url == '/' %} aria-current="page"{% endif %}>A</a>
+        <span class="site-nav-divider" aria-hidden="true"></span>
+      </div>
+      <div class="site-nav-links">
+        <a data-label="Repositories" href="{{ '/repositories/' | relative_url }}"{% if page.url == '/repositories/' %} aria-current="page"{% elsif page.url contains '/repositories/' %} aria-current="location"{% endif %}>Repositories</a>
+        <a data-label="Posts" href="{{ '/posts/' | relative_url }}"{% if page.url == '/posts/' %} aria-current="page"{% elsif page.url contains '/posts/' %} aria-current="location"{% endif %}>Posts</a>
+        <a data-label="CV" href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>CV</a>
+      </div>
+      {% if page.layout == 'post' and page.categories contains 'repositories' %}
+        {% include contents.html in_header=true %}
+      {% endif %}
+    </div>
+    </nav>
+</header>

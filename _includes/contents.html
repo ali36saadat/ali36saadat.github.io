@@ -1,0 +1,14 @@
+{% capture contents %}{% toc %}{% endcapture %}
+{% if contents contains '<a ' %}
+  <details class="content-disclosure{% if include.in_header %} site-contents{% endif %}">
+    {% if include.in_header %}
+      <summary aria-label="Contents">
+        <span class="site-contents-icon" aria-hidden="true">C</span>
+        <span class="site-contents-label">Contents</span>
+      </summary>
+    {% else %}
+      <summary>Contents</summary>
+    {% endif %}
+    <nav class="content-disclosure-content" aria-label="Table of contents">{{ contents }}</nav>
+  </details>
+{% endif %}
