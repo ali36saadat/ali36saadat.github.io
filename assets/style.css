@@ -269,6 +269,7 @@ img {
 }
 
 .archive-entry time,
+.archive-ongoing,
 .post-meta,
 .cv-date {
   color: var(--muted-color);
@@ -277,6 +278,7 @@ img {
 }
 
 .archive-entry time,
+.archive-ongoing,
 .cv-date {
   white-space: nowrap;
 }
@@ -289,8 +291,13 @@ img {
   text-align: right;
 }
 
-.archive-posts:has(.archive-item) {
+.archive-posts:has(.archive-item),
+.archive-repositories:has(.archive-item) {
   border-top: 1px solid var(--border-color);
+}
+
+.archive-repositories .archive-item:first-child {
+  padding-top: 20px;
 }
 
 .archive-posts .archive-entry {

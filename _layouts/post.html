@@ -21,7 +21,11 @@ layout: default
       <p class="post-excerpt">{{ excerpt | escape_once }}</p>
     {% endif %}
     <div class="post-meta">
-      <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date_to_string }}</time>
+      {% if page.ongoing %}
+        <div class="archive-ongoing">Ongoing</div>
+      {% else %}
+        <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date_to_string }}</time>
+      {% endif %}
       {% unless repository %}
         {% include contents.html %}
       {% endunless %}

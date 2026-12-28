@@ -17,7 +17,11 @@
           {% if excerpt != empty %}
             <p>{{ excerpt | escape_once }}</p>
           {% endif %}
-          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date_to_string }}</time>
+          {% if post.ongoing %}
+            <div class="archive-ongoing">Ongoing</div>
+          {% else %}
+            <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date_to_string }}</time>
+          {% endif %}
         </div>
         <span class="archive-arrow" aria-hidden="true">→</span>
       </a>
