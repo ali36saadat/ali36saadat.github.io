@@ -2,6 +2,7 @@
 layout: post
 title:  "Micro To Nano"
 excerpt: "Implementing neural networks and language models from scratch, following Andrej Karpathy’s Zero to Hero course"
+image: "https://github.com/user-attachments/assets/64805aca-699b-41f3-87d7-0840ce8745cd"
 categories: repositories
 toc: true
 ongoing: true
