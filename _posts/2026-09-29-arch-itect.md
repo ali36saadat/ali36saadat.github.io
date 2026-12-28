@@ -66,3 +66,6 @@ or
 | `shell` | changes default shell [zsh](https://www.zsh.org/).                              |
 | `gpg`   | generates [gpg](https://wiki.archlinux.org/title/GnuPG) key                     |
 | `git`   | generates [git configuration](https://www.git-scm.com/docs/git-config)          |
+
+## Links
+ **[REPO LINK](https://github.com/ali36saadat/arch-itect)**

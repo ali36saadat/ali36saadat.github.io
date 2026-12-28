@@ -1,5 +1,5 @@
 # Personal Website
-[![Header](https://github.com/user-attachments/assets/f8871016-f86d-4560-b910-e900c77e11af)](https://ali36saadat.github.io/repositories/ali36saadat.github.io)
+[![Header](https://github.com/user-attachments/assets/f8871016-f86d-4560-b910-e900c77e11af)](https://ali36saadat.github.io/repositories/ali36saadat-github-io)
 
 ## Usage
 **Requirements:** `ruby` 3.0.0 or higher, GCC and Make (check versions using `gcc -v`,`g++ -v`, and `make -v`)

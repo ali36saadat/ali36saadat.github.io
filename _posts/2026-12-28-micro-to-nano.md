@@ -22,5 +22,5 @@ A Generatively Pretrained Transformer (GPT), following the paper "Attention is A
 A minimal implementation of byte-level Byte Pair Encoding (BPE), the tokenization algorithm used in OpenAI's GPT models. [Folder](https://github.com/ali36saadat/micro-to-nano/tree/main/minbpe)
 
 ## Links
- **[COURSE LINK](https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ)**  
-
+ **[REPO LINK](https://github.com/ali36saadat/micro-to-nano)**  
+ **[COURSE LINK](https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ)**

@@ -31,5 +31,4 @@ bundle exec jekyll serve
 4: Browse to [http://localhost:4000](http://localhost:4000) ( or [http://127.0.0.1:4000](http://127.0.0.1:4000) )
 
 ## Links
- **[REPO LINK](https://github.com/ali36saadat/ali36saadat.github.io)**  
- **[POST LINK](https://ali36saadat.github.io/posts/website-with-jekyll)**
+ **[REPO LINK](https://github.com/ali36saadat/ali36saadat.github.io)**
