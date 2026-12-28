@@ -1,11 +1,11 @@
 ---
 layout: post
 title:  "Ali36Saadat.github.io"
-excerpt: "My Personal Website"
+excerpt: "Personal Website"
 image: "https://github.com/user-attachments/assets/f8871016-f86d-4560-b910-e900c77e11af"
-date: 2026-10-06
 categories: repositories
 toc: true
+ongoing: true
 ---
 
 ## Usage

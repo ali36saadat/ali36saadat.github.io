@@ -1,13 +1,12 @@
 ---
 layout: post
 title:  "Arch-itect"
-excerpt: "My Linux configuration files"
+excerpt: "Arch Linux Setup Script"
 image: "https://github.com/user-attachments/assets/f8f7e93d-cd16-4750-bc2d-c76f9c52e2f7"
-date: 2026-09-29
 categories: repositories
 toc: true
+ongoing: true
 ---
-# Arch-itect
 
 ## Description
 [Arch Linux](https://www.archlinux.org/) bootstrap scripts. Fork of [ASafaeirad - architect](https://github.com/ASafaeirad/architect)
